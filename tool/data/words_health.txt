@@ -1,0 +1,41 @@
+headache|n|A2|đau đầu|I have a bad headache.|Tôi đau đầu quá.
+fever|n|A2|sốt|The baby has a fever.|Em bé bị sốt.
+cough|n|A2|cơn ho|That cough sounds serious.|Cơn ho đó nghe nặng đấy.
+medicine|n|A2|thuốc|Take this medicine after meals.|Uống thuốc này sau bữa ăn.
+hospital|n|A2|bệnh viện|She works at a hospital.|Cô ấy làm ở bệnh viện.
+pain|n|A2|cơn đau|I feel pain in my back.|Tôi thấy đau ở lưng.
+stomach|n|A2|dạ dày, bụng|My stomach hurts.|Tôi bị đau bụng.
+throat|n|B1|cổ họng|I have a sore throat.|Tôi bị đau họng.
+shoulder|n|A2|vai|My left shoulder hurts.|Vai trái của tôi đau.
+knee|n|A2|đầu gối|He hurt his knee.|Anh ấy bị đau đầu gối.
+muscle|n|B1|cơ bắp|I pulled a muscle yesterday.|Hôm qua tôi bị căng cơ.
+injury|n|B1|chấn thương|His injury is not serious.|Chấn thương của anh ấy không nặng.
+disease|n|B1|bệnh|This disease spreads quickly.|Bệnh này lây nhanh.
+patient|n|B1|bệnh nhân|The doctor is with a patient.|Bác sĩ đang khám bệnh nhân.
+treatment|n|B1|sự điều trị|The treatment takes six weeks.|Đợt điều trị kéo dài sáu tuần.
+prescription|n|B2|đơn thuốc|You need a prescription for this.|Thuốc này cần có đơn.
+symptom|n|B2|triệu chứng|Tiredness is a common symptom.|Mệt mỏi là triệu chứng thường gặp.
+allergy|n|B1|dị ứng|I have an allergy to dust.|Tôi bị dị ứng bụi.
+surgery|n|B2|phẫu thuật|The surgery went well.|Ca phẫu thuật thành công.
+insurance|n|B1|bảo hiểm|Do you have health insurance?|Bạn có bảo hiểm y tế không?
+diet|n|B1|chế độ ăn|A healthy diet is important.|Chế độ ăn lành mạnh rất quan trọng.
+exercise|n|A2|tập thể dục|I need more exercise.|Tôi cần vận động nhiều hơn.
+weight|n|B1|cân nặng|He lost some weight.|Anh ấy sụt cân.
+breath|n|B1|hơi thở|Take a deep breath.|Hít một hơi thật sâu.
+emergency|n|B1|trường hợp khẩn cấp|Call this number in an emergency.|Gọi số này khi khẩn cấp.
+pharmacy|n|B1|hiệu thuốc|Is there a pharmacy near here?|Gần đây có hiệu thuốc không?
+bandage|n|B2|băng gạc|Put a bandage on the cut.|Dán băng vào vết cắt.
+nutrition|n|B2|dinh dưỡng|Good nutrition helps you heal.|Dinh dưỡng tốt giúp mau lành.
+recover|v|B1|hồi phục|It takes time to recover.|Cần thời gian để hồi phục.
+breathe|v|B1|thở|Breathe slowly and relax.|Thở chậm và thư giãn.
+relax|v|A2|thư giãn|You need to relax more.|Bạn cần thư giãn nhiều hơn.
+stretch|v|B1|duỗi, giãn cơ|Stretch before you run.|Giãn cơ trước khi chạy.
+sneeze|v|B2|hắt hơi|Pepper makes me sneeze.|Hạt tiêu làm tôi hắt hơi.
+prevent|v|B1|ngăn ngừa|Washing hands helps prevent illness.|Rửa tay giúp ngừa bệnh.
+healthy|adj|A2|khỏe mạnh|She looks healthy again.|Trông cô ấy khỏe lại rồi.
+sick|adj|A2|ốm, bệnh|I was sick last week.|Tuần trước tôi ốm.
+tired|adj|A2|mệt|I'm too tired to cook.|Tôi mệt quá không nấu nổi.
+dizzy|adj|B2|chóng mặt|I feel dizzy when I stand up.|Tôi chóng mặt khi đứng dậy.
+weak|adj|A2|yếu|My legs feel weak.|Chân tôi thấy yếu.
+exhausted|adj|B2|kiệt sức|We were exhausted after the trip.|Sau chuyến đi chúng tôi kiệt sức.
+pregnant|adj|B1|mang thai|My sister is pregnant.|Chị tôi đang mang thai.

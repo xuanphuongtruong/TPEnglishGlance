@@ -1,0 +1,75 @@
+# Build iOS trên Codemagic. Kho git là thư mục TPEnglishGlance.
+definitions:
+  scripts:
+    - &check
+      name: Kiểm tra mã và đối chiếu thuật toán Swift với Dart
+      script: |
+        set -e
+        export TZ=Asia/Ho_Chi_Minh # golden.json tính theo giờ địa phương
+        flutter pub get
+        flutter analyze
+        flutter test
+        swiftc ios/Shared/GlanceCore.swift tool/golden/main.swift -o /tmp/golden
+        /tmp/golden test/golden.json
+    - &widget
+      name: Kiểm tra nhanh mã Swift của widget
+      script: |
+        xcrun --sdk iphoneos swiftc -typecheck -parse-as-library -application-extension \
+          -swift-version 5 -module-name GlanceWidget -target arm64-apple-ios16.0 \
+          ios/Shared/*.swift ios/GlanceWidget/GlanceWidget.swift
+    - &pods
+      name: Cài pods
+      script: cd ios && pod install
+
+workflows:
+  # Chạy trước tiên: không cần tài khoản Apple, chỉ xem có biên dịch được không.
+  ios-check:
+    name: iOS compile check (no signing)
+    instance_type: mac_mini_m2
+    max_build_duration: 45
+    environment:
+      flutter: 3.41.6
+      xcode: latest
+      cocoapods: default
+    scripts:
+      - *check
+      - *widget
+      - *pods
+      - name: Build không ký
+        script: flutter build ios --release --no-codesign
+      - name: Widget phải nằm trong app
+        script: test -d build/ios/iphoneos/Runner.app/PlugIns/GlanceWidget.appex
+    artifacts:
+      - build/ios/iphoneos/*.app
+
+  ios-testflight:
+    name: iOS TestFlight
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    integrations:
+      app_store_connect: codemagic_app_store_key # tên khóa App Store Connect, giống tptflipcard
+    environment:
+      flutter: 3.41.6
+      xcode: latest
+      cocoapods: default
+      ios_signing:
+        distribution_type: app_store
+        # Khớp luôn com.thuphuc.tpenglishglance.widget; cần profile cho CẢ HAI bundle id.
+        bundle_identifier: com.thuphuc.tpenglishglance
+    scripts:
+      - *check
+      - *widget
+      - *pods
+      - name: Áp dụng chứng chỉ
+        script: xcode-project use-profiles
+      - name: Build IPA
+        script: |
+          flutter build ipa --release --build-number=$PROJECT_BUILD_NUMBER \
+            --export-options-plist=/Users/builder/export_options.plist
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true

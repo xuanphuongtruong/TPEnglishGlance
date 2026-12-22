@@ -1,0 +1,42 @@
+friend|n|A2|bạn bè|He is my best friend.|Anh ấy là bạn thân nhất của tôi.
+stranger|n|B1|người lạ|A stranger helped me.|Một người lạ đã giúp tôi.
+guest|n|A2|khách|We have a guest tonight.|Tối nay nhà có khách.
+couple|n|A2|cặp đôi|The young couple moved in today.|Cặp đôi trẻ dọn vào hôm nay.
+relative|n|B1|họ hàng|I stayed with a relative.|Tôi ở nhờ nhà họ hàng.
+wedding|n|A2|đám cưới|Their wedding is in June.|Đám cưới của họ vào tháng Sáu.
+funeral|n|B2|đám tang|Many people came to the funeral.|Nhiều người đến dự đám tang.
+birthday|n|A2|sinh nhật|When is your birthday?|Sinh nhật bạn khi nào?
+gift|n|A2|món quà|I got you a small gift.|Tôi có món quà nhỏ cho bạn.
+invitation|n|B1|lời mời|Thanks for the invitation.|Cảm ơn lời mời của bạn.
+conversation|n|B1|cuộc trò chuyện|We had a long conversation.|Chúng tôi trò chuyện rất lâu.
+promise|n|B1|lời hứa|He kept his promise.|Anh ấy giữ lời hứa.
+secret|n|A2|bí mật|Can you keep a secret?|Bạn giữ bí mật được không?
+rumor|n|B2|tin đồn|It's only a rumor.|Chỉ là tin đồn thôi.
+argument|n|B1|cuộc cãi vã|They had an argument last night.|Tối qua họ cãi nhau.
+advice|n|A2|lời khuyên|Let me give you some advice.|Để tôi cho bạn lời khuyên.
+favor|n|B1|sự giúp đỡ|Could you do me a favor?|Bạn giúp tôi một việc nhé?
+culture|n|B1|văn hóa|I love Vietnamese culture.|Tôi yêu văn hóa Việt Nam.
+tradition|n|B1|truyền thống|It is an old family tradition.|Đó là truyền thống lâu đời của gia đình.
+community|n|B1|cộng đồng|Our community is very close.|Cộng đồng chúng tôi rất gắn bó.
+generation|n|B1|thế hệ|Each generation has its own music.|Mỗi thế hệ có âm nhạc riêng.
+law|n|B1|luật|It is against the law.|Việc đó trái luật.
+invite|v|A2|mời|Let's invite them to dinner.|Hãy mời họ ăn tối.
+introduce|v|B1|giới thiệu|Let me introduce my wife.|Để tôi giới thiệu vợ tôi.
+greet|v|B1|chào hỏi|They greet every guest at the door.|Họ chào từng vị khách ở cửa.
+agree|v|A2|đồng ý|I agree with you.|Tôi đồng ý với bạn.
+refuse|v|B1|từ chối|He may refuse the offer.|Anh ấy có thể từ chối lời đề nghị.
+argue|v|B1|tranh cãi|Let's not argue about it.|Đừng cãi nhau về chuyện đó.
+support|v|B1|ủng hộ|My parents support my choice.|Bố mẹ ủng hộ lựa chọn của tôi.
+gossip|v|B2|buôn chuyện|They gossip all day long.|Họ buôn chuyện suốt ngày.
+celebrate|v|B1|ăn mừng|Let's celebrate tonight.|Tối nay ăn mừng nhé.
+marry|v|A2|kết hôn|They will marry in spring.|Họ sẽ cưới vào mùa xuân.
+divorce|v|B2|ly hôn|They decided to divorce.|Họ quyết định ly hôn.
+respect|v|B1|tôn trọng|I respect your decision.|Tôi tôn trọng quyết định của bạn.
+ignore|v|B1|phớt lờ|Just ignore him.|Cứ mặc kệ anh ta.
+interrupt|v|B1|ngắt lời|Sorry to interrupt you.|Xin lỗi vì ngắt lời bạn.
+pretend|v|B1|giả vờ|Don't pretend you don't know.|Đừng giả vờ không biết.
+persuade|v|B2|thuyết phục|I tried to persuade her.|Tôi đã cố thuyết phục cô ấy.
+popular|adj|A2|phổ biến, nổi tiếng|This song is popular now.|Bài hát này đang nổi.
+private|adj|B1|riêng tư|This is a private matter.|Đây là chuyện riêng.
+equal|adj|B1|bình đẳng, bằng nhau|All people are equal.|Mọi người đều bình đẳng.
+mutual|adj|B2|lẫn nhau, chung|We met through a mutual friend.|Chúng tôi quen qua một người bạn chung.

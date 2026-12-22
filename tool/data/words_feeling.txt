@@ -1,0 +1,50 @@
+happy|adj|A2|vui, hạnh phúc|I'm happy to see you.|Tôi vui khi gặp bạn.
+angry|adj|A2|tức giận|Why are you angry with me?|Sao bạn giận tôi?
+afraid|adj|A2|sợ|She is afraid of snakes.|Cô ấy sợ rắn.
+worried|adj|A2|lo lắng|I'm worried about the exam.|Tôi lo về kỳ thi.
+bored|adj|A2|chán|The kids are bored at home.|Bọn trẻ chán khi ở nhà.
+excited|adj|A2|háo hức|We are excited about the trip.|Chúng tôi háo hức về chuyến đi.
+surprised|adj|A2|ngạc nhiên|I was surprised by the news.|Tôi ngạc nhiên về tin đó.
+proud|adj|B1|tự hào|I'm proud of you.|Tôi tự hào về bạn.
+lonely|adj|B1|cô đơn|He feels lonely in the city.|Anh ấy thấy cô đơn ở thành phố.
+jealous|adj|B1|ghen tị|Don't be jealous of your friends.|Đừng ghen tị với bạn bè.
+nervous|adj|B1|hồi hộp, lo lắng|I get nervous before a speech.|Tôi hồi hộp trước khi phát biểu.
+embarrassed|adj|B1|xấu hổ, ngượng|I was so embarrassed.|Tôi ngượng quá trời.
+disappointed|adj|B1|thất vọng|She was disappointed with the result.|Cô ấy thất vọng với kết quả.
+confused|adj|B1|bối rối|I'm confused by this map.|Tấm bản đồ này làm tôi rối.
+grateful|adj|B2|biết ơn|I'm grateful for your help.|Tôi biết ơn sự giúp đỡ của bạn.
+annoyed|adj|B1|bực mình|He is annoyed by the noise.|Anh ấy bực vì tiếng ồn.
+calm|adj|B1|bình tĩnh|Stay calm and think.|Hãy bình tĩnh suy nghĩ.
+upset|adj|B1|buồn bực|She is upset about the mistake.|Cô ấy buồn vì sai sót đó.
+satisfied|adj|B1|hài lòng|Are you satisfied with the room?|Bạn hài lòng với phòng không?
+curious|adj|B1|tò mò|Children are naturally curious.|Trẻ em vốn tò mò.
+anxious|adj|B2|lo âu|I felt anxious all night.|Tôi lo âu suốt đêm.
+frustrated|adj|B2|bực bội, nản|He got frustrated and quit.|Anh ấy nản rồi bỏ cuộc.
+overwhelmed|adj|B2|quá tải, choáng ngợp|I feel overwhelmed at work.|Tôi thấy quá tải ở chỗ làm.
+relieved|adj|B2|nhẹ nhõm|We were relieved to hear that.|Nghe vậy chúng tôi nhẹ cả người.
+friendly|adj|A2|thân thiện|The staff are friendly.|Nhân viên thân thiện.
+honest|adj|B1|trung thực|Please be honest with me.|Hãy thành thật với tôi.
+polite|adj|A2|lịch sự|He is always polite.|Anh ấy luôn lịch sự.
+rude|adj|B1|thô lỗ|It's rude to interrupt.|Ngắt lời người khác là thô lỗ.
+shy|adj|A2|nhút nhát|My son is a little shy.|Con trai tôi hơi nhút nhát.
+lazy|adj|A2|lười|I feel lazy on rainy days.|Ngày mưa tôi thấy lười.
+brave|adj|B1|dũng cảm|You were very brave.|Bạn đã rất dũng cảm.
+generous|adj|B1|hào phóng|Our boss is generous.|Sếp chúng tôi hào phóng.
+selfish|adj|B1|ích kỷ|Don't be so selfish.|Đừng ích kỷ như vậy.
+stubborn|adj|B2|bướng bỉnh|My father is stubborn.|Bố tôi bướng bỉnh.
+humble|adj|B2|khiêm tốn|She is rich but humble.|Cô ấy giàu mà khiêm tốn.
+thoughtful|adj|B2|chu đáo|What a thoughtful gift!|Món quà thật chu đáo!
+confident|adj|B1|tự tin|Try to look confident.|Cố tỏ ra tự tin.
+trust|v|B1|tin tưởng|You can trust me.|Bạn có thể tin tôi.
+admire|v|B1|ngưỡng mộ|I admire her courage.|Tôi ngưỡng mộ lòng can đảm của cô ấy.
+regret|v|B1|hối tiếc|You won't regret it.|Bạn sẽ không hối tiếc đâu.
+forgive|v|B1|tha thứ|Please forgive me.|Xin hãy tha thứ cho tôi.
+complain|v|B1|phàn nàn|They complain about everything.|Họ phàn nàn về mọi thứ.
+apologize|v|B1|xin lỗi|I want to apologize to you.|Tôi muốn xin lỗi bạn.
+encourage|v|B1|khuyến khích|Parents should encourage their kids.|Cha mẹ nên khuyến khích con.
+cry|v|A2|khóc|The movie made me cry.|Bộ phim làm tôi khóc.
+laugh|v|A2|cười to|He always makes me laugh.|Anh ấy luôn làm tôi cười.
+courage|n|B2|lòng can đảm|It takes courage to say no.|Nói không cần có can đảm.
+patience|n|B2|sự kiên nhẫn|Teaching needs patience.|Dạy học cần kiên nhẫn.
+mood|n|B1|tâm trạng|She is in a good mood.|Cô ấy đang vui.
+relationship|n|B1|mối quan hệ|They have a close relationship.|Họ có mối quan hệ thân thiết.

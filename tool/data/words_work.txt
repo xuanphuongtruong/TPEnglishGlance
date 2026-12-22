@@ -1,0 +1,65 @@
+office|n|A2|văn phòng|Our office is on the third floor.|Văn phòng chúng tôi ở tầng ba.
+meeting|n|A2|cuộc họp|The meeting starts at nine.|Cuộc họp bắt đầu lúc chín giờ.
+manager|n|A2|quản lý|I need to ask my manager.|Tôi cần hỏi quản lý.
+customer|n|A2|khách hàng|The customer is waiting.|Khách hàng đang chờ.
+salary|n|B1|lương|She earns a good salary.|Cô ấy có mức lương tốt.
+colleague|n|B1|đồng nghiệp|My colleague helped me a lot.|Đồng nghiệp giúp tôi rất nhiều.
+deadline|n|B1|hạn chót|The deadline is Friday.|Hạn chót là thứ Sáu.
+interview|n|B1|buổi phỏng vấn|My interview went well.|Buổi phỏng vấn của tôi ổn.
+employee|n|B1|nhân viên|Every employee has a badge.|Mỗi nhân viên có một thẻ.
+employer|n|B1|nhà tuyển dụng|My employer pays for lunch.|Công ty tôi trả tiền ăn trưa.
+department|n|B1|phòng ban|Which department are you in?|Bạn ở phòng ban nào?
+contract|n|B1|hợp đồng|Read the contract carefully.|Hãy đọc kỹ hợp đồng.
+invoice|n|B2|hóa đơn thanh toán|Please send me the invoice.|Vui lòng gửi hóa đơn cho tôi.
+budget|n|B1|ngân sách|We have a small budget.|Chúng tôi có ngân sách nhỏ.
+profit|n|B1|lợi nhuận|The company made a profit.|Công ty có lãi.
+supplier|n|B2|nhà cung cấp|We found a new supplier.|Chúng tôi tìm được nhà cung cấp mới.
+shipment|n|B2|lô hàng|The shipment arrives tomorrow.|Lô hàng đến vào ngày mai.
+warehouse|n|B2|nhà kho|The warehouse is almost full.|Nhà kho gần đầy.
+quality|n|B1|chất lượng|Quality matters more than price.|Chất lượng quan trọng hơn giá.
+task|n|B1|nhiệm vụ, việc|This task takes two hours.|Việc này mất hai tiếng.
+goal|n|B1|mục tiêu|Our goal is very clear.|Mục tiêu của chúng tôi rất rõ.
+skill|n|B1|kỹ năng|Listening is a useful skill.|Lắng nghe là kỹ năng hữu ích.
+experience|n|B1|kinh nghiệm|Do you have any experience?|Bạn có kinh nghiệm không?
+resume|n|B1|sơ yếu lý lịch|Please attach your resume.|Vui lòng đính kèm sơ yếu lý lịch.
+promotion|n|B2|sự thăng chức|He got a promotion last month.|Tháng trước anh ấy được thăng chức.
+feedback|n|B1|phản hồi, góp ý|Thank you for your feedback.|Cảm ơn góp ý của bạn.
+agenda|n|B2|chương trình họp|What is on the agenda today?|Hôm nay họp những nội dung gì?
+strategy|n|B2|chiến lược|We need a better strategy.|Chúng ta cần chiến lược tốt hơn.
+responsibility|n|B1|trách nhiệm|Safety is everyone's responsibility.|An toàn là trách nhiệm của mọi người.
+overtime|n|B2|giờ làm thêm|I worked overtime last night.|Tối qua tôi làm thêm giờ.
+hire|v|B1|thuê, tuyển|They plan to hire ten people.|Họ định tuyển mười người.
+apply|v|B1|nộp đơn, áp dụng|You should apply for this job.|Bạn nên nộp đơn cho công việc này.
+resign|v|B2|từ chức|She decided to resign.|Cô ấy quyết định từ chức.
+retire|v|B1|nghỉ hưu|He will retire next year.|Sang năm ông ấy nghỉ hưu.
+achieve|v|B1|đạt được|You can achieve your goals.|Bạn có thể đạt được mục tiêu.
+improve|v|B1|cải thiện|I want to improve my English.|Tôi muốn cải thiện tiếng Anh.
+confirm|v|B1|xác nhận|Please confirm your order.|Vui lòng xác nhận đơn hàng.
+cancel|v|B1|hủy|We had to cancel the meeting.|Chúng tôi phải hủy cuộc họp.
+postpone|v|B2|hoãn lại|Let's postpone it until Monday.|Hoãn đến thứ Hai nhé.
+attend|v|B1|tham dự|Will you attend the workshop?|Bạn có tham dự hội thảo không?
+approve|v|B2|phê duyệt|My boss will approve the plan.|Sếp tôi sẽ duyệt kế hoạch.
+submit|v|B2|nộp, gửi|Submit the form by Friday.|Nộp đơn trước thứ Sáu.
+negotiate|v|B2|đàm phán|We can negotiate the price.|Ta có thể thương lượng giá.
+organize|v|B1|tổ chức|Who will organize the event?|Ai sẽ tổ chức sự kiện?
+deliver|v|B1|giao hàng|They deliver within two days.|Họ giao hàng trong hai ngày.
+increase|v|B1|tăng|Sales increase every summer.|Doanh số tăng mỗi mùa hè.
+reduce|v|B1|giảm|We must reduce our costs.|Chúng ta phải giảm chi phí.
+solve|v|B1|giải quyết|Let's solve this problem now.|Hãy giải quyết vấn đề này ngay.
+explain|v|A2|giải thích|Can you explain it again?|Bạn giải thích lại được không?
+prepare|v|A2|chuẩn bị|I need to prepare a report.|Tôi cần chuẩn bị báo cáo.
+suggest|v|B1|đề xuất, gợi ý|I suggest a short break.|Tôi đề xuất nghỉ một lát.
+handle|v|B2|xử lý|I can handle this myself.|Tôi tự xử lý được việc này.
+assign|v|B2|phân công|I will assign you a new task.|Tôi sẽ giao bạn việc mới.
+efficient|adj|B2|hiệu quả, năng suất|This method is more efficient.|Cách này hiệu quả hơn.
+reliable|adj|B2|đáng tin cậy|She is a reliable worker.|Cô ấy là người làm việc đáng tin.
+available|adj|B1|có sẵn, rảnh|Are you available tomorrow?|Mai bạn rảnh không?
+urgent|adj|B1|khẩn cấp|This email is urgent.|Email này khẩn.
+professional|adj|B1|chuyên nghiệp|The team is very professional.|Đội ngũ rất chuyên nghiệp.
+flexible|adj|B2|linh hoạt|My working hours are flexible.|Giờ làm của tôi linh hoạt.
+productive|adj|B2|năng suất|It was a productive day.|Hôm nay làm được nhiều việc.
+accurate|adj|B2|chính xác|The numbers must be accurate.|Con số phải chính xác.
+temporary|adj|B2|tạm thời|This is only a temporary job.|Đây chỉ là việc tạm thời.
+annual|adj|B2|hằng năm|The annual report is ready.|Báo cáo thường niên đã xong.
+immediately|adv|B1|ngay lập tức|Please call me immediately.|Hãy gọi cho tôi ngay.
+currently|adv|B2|hiện tại|I'm currently looking for work.|Hiện tôi đang tìm việc.

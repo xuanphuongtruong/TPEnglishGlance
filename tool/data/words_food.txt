@@ -1,0 +1,43 @@
+breakfast|n|A2|bữa sáng|I skip breakfast sometimes.|Đôi khi tôi bỏ bữa sáng.
+menu|n|A2|thực đơn|Can I see the menu?|Cho tôi xem thực đơn được không?
+dish|n|A2|món ăn, đĩa|This dish is too salty.|Món này mặn quá.
+vegetable|n|A2|rau củ|Eat at least one vegetable a day.|Mỗi ngày ăn ít nhất một loại rau.
+beef|n|A2|thịt bò|The beef is very tender.|Thịt bò rất mềm.
+pork|n|A2|thịt heo|I'd like the grilled pork.|Cho tôi món thịt heo nướng.
+shrimp|n|B1|con tôm|He is allergic to shrimp.|Anh ấy bị dị ứng tôm.
+noodle|n|A2|mì, bún|This noodle soup is delicious.|Món bún nước này ngon tuyệt.
+fruit|n|A2|trái cây|Mango is my favorite fruit.|Xoài là trái cây tôi thích nhất.
+meal|n|A2|bữa ăn|Thank you for the meal.|Cảm ơn vì bữa ăn.
+snack|n|A2|đồ ăn vặt|I want a light snack.|Tôi muốn ăn nhẹ chút gì đó.
+dessert|n|A2|món tráng miệng|What's for dessert?|Tráng miệng có món gì?
+flavor|n|B1|hương vị|Which flavor do you like?|Bạn thích vị nào?
+recipe|n|B1|công thức nấu ăn|This is my mother's recipe.|Đây là công thức của mẹ tôi.
+ingredient|n|B1|nguyên liệu|Garlic is the main ingredient.|Tỏi là nguyên liệu chính.
+bowl|n|A2|cái bát, tô|I ate a big bowl of rice.|Tôi ăn một tô cơm to.
+spoon|n|A2|cái thìa, muỗng|Can I have a spoon?|Cho tôi xin cái thìa.
+knife|n|A2|con dao|This knife is very sharp.|Con dao này rất bén.
+bill|n|A2|hóa đơn tính tiền|Could we have the bill?|Cho chúng tôi tính tiền.
+leftovers|n|B2|đồ ăn thừa|We had leftovers for lunch.|Trưa nay chúng tôi ăn đồ còn lại.
+appetite|n|B2|sự thèm ăn|I've lost my appetite.|Tôi chẳng còn muốn ăn nữa.
+cook|v|A2|nấu ăn|I cook dinner every day.|Tôi nấu bữa tối mỗi ngày.
+taste|v|A2|nếm, có vị|These grapes taste sweet.|Nho này có vị ngọt.
+boil|v|B1|đun sôi, luộc|Boil the eggs for ten minutes.|Luộc trứng mười phút.
+fry|v|B1|chiên, rán|Fry the fish in hot oil.|Chiên cá trong dầu nóng.
+bake|v|B1|nướng bánh|I bake bread on weekends.|Cuối tuần tôi nướng bánh mì.
+stir|v|B1|khuấy|Stir the soup slowly.|Khuấy súp chậm thôi.
+chop|v|B1|băm, thái|Chop the onions first.|Thái hành trước.
+pour|v|B1|rót, đổ|Pour some water into the cup.|Rót ít nước vào cốc.
+order|v|A2|gọi món, đặt hàng|Are you ready to order?|Bạn gọi món chưa?
+swallow|v|B2|nuốt|Swallow the pill with water.|Nuốt viên thuốc với nước.
+hungry|adj|A2|đói|I'm so hungry right now.|Giờ tôi đói quá.
+thirsty|adj|A2|khát|Are you thirsty?|Bạn khát không?
+spicy|adj|A2|cay|I can't eat spicy food.|Tôi không ăn cay được.
+sour|adj|A2|chua|The lemon is very sour.|Chanh rất chua.
+bitter|adj|B1|đắng|Black coffee tastes bitter.|Cà phê đen có vị đắng.
+salty|adj|A2|mặn|The soup is a bit salty.|Súp hơi mặn.
+fresh|adj|A2|tươi|The fish is fresh today.|Hôm nay cá tươi.
+raw|adj|B1|sống, chưa nấu|I don't eat raw meat.|Tôi không ăn thịt sống.
+ripe|adj|B2|chín (trái cây)|This banana isn't ripe yet.|Chuối này chưa chín.
+delicious|adj|A2|ngon|Your cake is delicious.|Bánh của bạn ngon quá.
+frozen|adj|B1|đông lạnh|We only have frozen fish.|Chúng tôi chỉ có cá đông lạnh.
+vegetarian|n|B1|người ăn chay|My sister is a vegetarian.|Chị tôi ăn chay.

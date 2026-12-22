@@ -1,0 +1,62 @@
+How much is it?|A2|money|Cái này bao nhiêu tiền?|I like this bag. How much is it?|Tôi thích cái túi này. Bao nhiêu vậy?
+I'm just looking.|A2|money|Tôi chỉ xem thôi.|No thanks, I'm just looking.|Không cảm ơn, tôi chỉ xem thôi.
+Can I try it on?|A2|money|Tôi mặc thử được không?|It's lovely. Can I try it on?|Đẹp quá. Tôi mặc thử được không?
+It doesn't fit me.|B1|money|Nó không vừa với tôi.|Sorry, it doesn't fit me.|Xin lỗi, nó không vừa với tôi.
+Do you take cards?|A2|money|Ở đây có nhận thẻ không?|I have no cash. Do you take cards?|Tôi không có tiền mặt. Có nhận thẻ không?
+Keep the change.|B1|money|Khỏi thối tiền.|Here's a twenty. Keep the change.|Hai mươi đây. Khỏi thối nhé.
+That's a rip-off.|B2|money|Đắt cắt cổ.|Ten dollars for water? That's a rip-off.|Chai nước mười đô á? Đắt cắt cổ.
+A table for two, please.|A2|food|Cho tôi bàn hai người.|Hello. A table for two, please.|Xin chào. Cho tôi bàn hai người.
+I'm full.|A2|food|Tôi no rồi.|No more rice, thanks. I'm full.|Thôi không cơm nữa. Tôi no rồi.
+What do you recommend?|B1|food|Bạn gợi ý món nào?|It all looks good. What do you recommend?|Món nào cũng ngon. Bạn gợi ý món nào?
+Check, please.|A2|food|Tính tiền giúp.|We're finished. Check, please.|Chúng tôi xong rồi. Tính tiền giúp.
+It's on me.|B1|food|Để tôi trả.|Put your wallet away. It's on me.|Cất ví đi. Để tôi trả.
+For here or to go?|A2|food|Dùng tại đây hay mang đi?|One latte. For here or to go?|Một latte. Dùng tại đây hay mang đi?
+Can I get it to go?|B1|food|Cho tôi mang về nhé?|I'm in a hurry. Can I get it to go?|Tôi đang vội. Cho tôi mang về nhé?
+Let's split the bill.|B1|food|Mình chia tiền nhé.|There are four of us. Let's split the bill.|Có bốn người. Mình chia tiền nhé.
+I'm lost.|A2|travel|Tôi bị lạc.|Excuse me, I'm lost.|Xin lỗi, tôi bị lạc.
+Where is the restroom?|A2|travel|Nhà vệ sinh ở đâu?|Excuse me, where is the restroom?|Xin hỏi nhà vệ sinh ở đâu?
+How do I get there?|A2|travel|Tôi đến đó bằng cách nào?|It looks far. How do I get there?|Có vẻ xa. Tôi đến đó bằng cách nào?
+Is it far from here?|A2|travel|Có xa đây không?|The museum? Is it far from here?|Bảo tàng à? Có xa đây không?
+Drop me off here.|B1|travel|Cho tôi xuống đây.|This is fine. Drop me off here.|Chỗ này được rồi. Cho tôi xuống đây.
+I'd like to check in.|A2|travel|Tôi muốn nhận phòng.|Hello, I'd like to check in.|Xin chào, tôi muốn nhận phòng.
+What time is checkout?|A2|travel|Mấy giờ trả phòng?|Great room. What time is checkout?|Phòng đẹp quá. Mấy giờ trả phòng?
+I missed my flight.|B1|travel|Tôi bị lỡ chuyến bay.|Please help. I missed my flight.|Giúp tôi với. Tôi bị lỡ chuyến bay.
+Is this seat taken?|A2|travel|Chỗ này có ai ngồi chưa?|Excuse me, is this seat taken?|Xin lỗi, chỗ này có ai ngồi chưa?
+Have a safe trip!|A2|travel|Đi đường bình an nhé!|Goodbye, and have a safe trip!|Tạm biệt, đi đường bình an nhé!
+I don't feel well.|A2|health|Tôi thấy không khỏe.|Can I go home? I don't feel well.|Tôi về được không? Tôi không khỏe.
+I caught a cold.|B1|health|Tôi bị cảm.|I caught a cold last weekend.|Cuối tuần trước tôi bị cảm.
+Get well soon!|A2|health|Mau khỏe nhé!|I heard you're sick. Get well soon!|Nghe nói bạn ốm. Mau khỏe nhé!
+I need to see a doctor.|A2|health|Tôi cần gặp bác sĩ.|It hurts. I need to see a doctor.|Đau quá. Tôi cần gặp bác sĩ.
+Call an ambulance!|B1|health|Gọi xe cấp cứu đi!|He's not moving. Call an ambulance!|Anh ấy không cử động. Gọi xe cấp cứu đi!
+Bless you!|A2|health|Chúc sức khỏe! (khi ai hắt hơi)|Bless you! Do you need a tissue?|Chúc sức khỏe! Bạn cần khăn giấy không?
+Take it easy.|B1|health|Cứ từ từ, nghỉ ngơi đi.|You're still weak. Take it easy.|Bạn còn yếu. Cứ từ từ thôi.
+I'm running late.|B1|work|Tôi sắp trễ rồi.|Sorry, I'm running late.|Xin lỗi, tôi đến trễ một chút.
+Let's get started.|A2|work|Bắt đầu thôi.|Everyone's here. Let's get started.|Đông đủ rồi. Bắt đầu thôi.
+Any questions?|A2|work|Có câu hỏi nào không?|That's all. Any questions?|Hết rồi. Có câu hỏi nào không?
+I'll get back to you.|B1|work|Tôi sẽ trả lời bạn sau.|Let me check and I'll get back to you.|Để tôi xem rồi trả lời bạn sau.
+Keep me posted.|B2|work|Có gì báo tôi nhé.|Keep me posted on the project.|Có tiến triển gì về dự án thì báo tôi.
+I'm swamped.|B2|work|Tôi ngập đầu việc.|I can't today. I'm swamped.|Hôm nay không được. Tôi ngập đầu việc.
+Call it a day.|B2|work|Nghỉ thôi, hết giờ rồi.|It's late. Let's call it a day.|Muộn rồi. Nghỉ thôi.
+Could you give me a hand?|B1|work|Bạn giúp tôi một tay nhé?|This is heavy. Could you give me a hand?|Cái này nặng. Giúp tôi một tay nhé?
+We're on the same page.|B2|work|Chúng ta hiểu ý nhau.|Good, we're on the same page.|Tốt, chúng ta hiểu ý nhau.
+Think outside the box.|B2|work|Nghĩ khác lối mòn.|To solve this, think outside the box.|Muốn giải bài này, hãy nghĩ khác lối mòn.
+How do you spell that?|A2|study|Từ đó đánh vần sao?|Your name? How do you spell that?|Tên bạn à? Đánh vần sao?
+What does this mean?|A2|study|Cái này nghĩa là gì?|I'm confused. What does this mean?|Tôi không hiểu. Cái này nghĩa là gì?
+Practice makes perfect.|B1|study|Có công mài sắt có ngày nên kim.|Keep trying. Practice makes perfect.|Cố lên. Có công mài sắt có ngày nên kim.
+It's a piece of cake.|B1|study|Dễ như ăn bánh.|The test? It's a piece of cake.|Bài kiểm tra à? Dễ như ăn bánh.
+The internet is down.|B1|study|Mạng bị sập rồi.|I can't work. The internet is down.|Tôi không làm việc được. Mạng sập rồi.
+I'm so proud of you.|A2|feeling|Tôi rất tự hào về bạn.|You did it! I'm so proud of you.|Bạn làm được rồi! Tôi rất tự hào.
+Cheer up!|B1|feeling|Vui lên nào!|Cheer up! Tomorrow is a new day.|Vui lên! Mai là ngày mới.
+I'm fed up.|B2|feeling|Tôi chán ngấy rồi.|I'm fed up with this traffic.|Tôi chán ngấy cảnh kẹt xe này.
+I can't stand it.|B2|feeling|Tôi không chịu nổi.|That noise! I can't stand it.|Tiếng ồn đó! Tôi không chịu nổi.
+It made my day.|B2|feeling|Nó làm tôi vui cả ngày.|Your message? It made my day.|Tin nhắn của bạn làm tôi vui cả ngày.
+Under the weather|B2|health|Hơi mệt, không khỏe|I'm feeling under the weather today.|Hôm nay tôi hơi mệt.
+Once in a blue moon|B2|social|Năm thì mười họa|We meet once in a blue moon.|Năm thì mười họa chúng tôi mới gặp.
+Break the ice|B2|social|Phá vỡ sự ngượng ngùng|He told a joke to break the ice.|Anh ấy kể chuyện cười cho đỡ ngại.
+Congratulations!|A2|social|Chúc mừng!|Congratulations! When is the wedding?|Chúc mừng! Khi nào cưới?
+Can I ask you a favor?|B1|social|Tôi nhờ bạn chút được không?|Hey, can I ask you a favor?|Này, tôi nhờ bạn chút được không?
+Let's keep in touch.|B1|social|Giữ liên lạc nhé.|It was fun. Let's keep in touch.|Vui lắm. Giữ liên lạc nhé.
+Sorry to bother you.|B1|social|Xin lỗi đã làm phiền.|Sorry to bother you. Is Nam here?|Xin lỗi đã làm phiền. Nam có ở đây không?
+It's raining hard.|A2|nature|Trời mưa to.|Take a coat. It's raining hard.|Mặc áo khoác vào. Trời mưa to.
+It's freezing outside.|B1|nature|Ngoài trời lạnh cóng.|Close the door. It's freezing outside.|Đóng cửa đi. Ngoài trời lạnh cóng.
+What's the weather like?|A2|nature|Thời tiết thế nào?|What's the weather like in Hanoi?|Thời tiết Hà Nội thế nào?

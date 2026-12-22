@@ -1,0 +1,2 @@
+// Lấy FLUTTER_BUILD_NAME/NUMBER để phiên bản widget luôn trùng phiên bản app.
+#include? "../Flutter/Generated.xcconfig"

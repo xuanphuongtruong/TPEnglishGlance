@@ -1,0 +1,47 @@
+language|n|A2|ngôn ngữ|English is a global language.|Tiếng Anh là ngôn ngữ toàn cầu.
+lesson|n|A2|bài học|Today's lesson is easy.|Bài học hôm nay dễ.
+homework|n|A2|bài tập về nhà|Have you done your homework?|Con làm bài tập chưa?
+mistake|n|A2|lỗi sai|Everyone makes a mistake sometimes.|Ai cũng có lúc mắc lỗi.
+knowledge|n|B1|kiến thức|His knowledge of history is amazing.|Kiến thức lịch sử của anh ấy thật tuyệt.
+degree|n|B1|bằng cấp, độ|She has a degree in law.|Cô ấy có bằng luật.
+scholarship|n|B2|học bổng|He won a full scholarship.|Anh ấy giành học bổng toàn phần.
+research|n|B1|nghiên cứu|The research took five years.|Nghiên cứu mất năm năm.
+evidence|n|B2|bằng chứng|There is no evidence of that.|Không có bằng chứng cho điều đó.
+opinion|n|B1|ý kiến|In my opinion, it's too risky.|Theo tôi, việc đó quá mạo hiểm.
+example|n|A2|ví dụ|Give me one example.|Cho tôi một ví dụ.
+password|n|A2|mật khẩu|I forgot my password.|Tôi quên mật khẩu.
+screen|n|A2|màn hình|The screen is too bright.|Màn hình sáng quá.
+device|n|B1|thiết bị|Connect your device to the internet.|Kết nối thiết bị với internet.
+battery|n|A2|pin|My battery is almost dead.|Pin của tôi sắp hết.
+software|n|B1|phần mềm|The software needs an update.|Phần mềm cần được cập nhật.
+website|n|A2|trang web|Visit our website for details.|Xem chi tiết trên trang web.
+network|n|B1|mạng lưới|The network is down again.|Mạng lại sập rồi.
+privacy|n|B2|sự riêng tư|I care about my privacy.|Tôi coi trọng sự riêng tư.
+memory|n|B1|trí nhớ, bộ nhớ|She has a great memory.|Cô ấy có trí nhớ rất tốt.
+learn|v|A2|học|I learn ten words a day.|Tôi học mười từ mỗi ngày.
+teach|v|A2|dạy|Can you teach me to swim?|Bạn dạy tôi bơi được không?
+understand|v|A2|hiểu|I don't understand the question.|Tôi không hiểu câu hỏi.
+practice|v|A2|luyện tập|Practice speaking every day.|Hãy luyện nói mỗi ngày.
+repeat|v|A2|lặp lại|Could you repeat that?|Bạn nhắc lại được không?
+translate|v|B1|dịch|Please translate this sentence.|Hãy dịch câu này.
+pronounce|v|B1|phát âm|How do you pronounce this word?|Từ này phát âm thế nào?
+memorize|v|B2|học thuộc|I tried to memorize the list.|Tôi cố học thuộc danh sách.
+focus|v|B1|tập trung|I can't focus with that noise.|Ồn thế tôi không tập trung được.
+fail|v|B1|trượt, thất bại|Don't be afraid to fail.|Đừng sợ thất bại.
+succeed|v|B1|thành công|Work hard and you will succeed.|Chăm chỉ thì bạn sẽ thành công.
+discover|v|B1|khám phá ra|Scientists discover new species every year.|Năm nào các nhà khoa học cũng tìm ra loài mới.
+invent|v|B1|phát minh|Who will invent the next big thing?|Ai sẽ phát minh ra thứ lớn lao tiếp theo?
+download|v|A2|tải xuống|You can download the app for free.|Bạn có thể tải ứng dụng miễn phí.
+delete|v|A2|xóa|Don't delete this photo.|Đừng xóa tấm ảnh này.
+search|v|A2|tìm kiếm|Search for the nearest hotel.|Tìm khách sạn gần nhất.
+connect|v|B1|kết nối|I can't connect to the wifi.|Tôi không kết nối được wifi.
+update|v|B1|cập nhật|Please update your address.|Vui lòng cập nhật địa chỉ.
+install|v|B1|cài đặt|Install the app first.|Cài ứng dụng trước đã.
+difficult|adj|A2|khó|The test was difficult.|Bài kiểm tra khó.
+simple|adj|A2|đơn giản|The answer is simple.|Câu trả lời đơn giản.
+fluent|adj|B1|trôi chảy|She is fluent in Japanese.|Cô ấy nói tiếng Nhật trôi chảy.
+useful|adj|A2|hữu ích|This book is really useful.|Cuốn sách này thật hữu ích.
+complicated|adj|B1|phức tạp|The rules are complicated.|Luật chơi phức tạp.
+obvious|adj|B1|rõ ràng, hiển nhiên|The reason is obvious.|Lý do quá rõ ràng.
+digital|adj|B1|kỹ thuật số|I read digital books.|Tôi đọc sách điện tử.
+wireless|adj|B2|không dây|I use a wireless mouse.|Tôi dùng chuột không dây.

@@ -1,0 +1,70 @@
+wake|v|A2|thức dậy|I usually wake at six.|Tôi thường thức dậy lúc sáu giờ.
+borrow|v|A2|mượn|Can I borrow your pen?|Tôi mượn bút của bạn được không?
+lend|v|A2|cho mượn|She will lend me her car.|Cô ấy sẽ cho tôi mượn xe.
+share|v|A2|chia sẻ, dùng chung|We share a small kitchen.|Chúng tôi dùng chung một căn bếp nhỏ.
+choose|v|A2|chọn|You can choose any color.|Bạn có thể chọn màu nào cũng được.
+forget|v|A2|quên|Don't forget your keys.|Đừng quên chìa khóa nhé.
+remember|v|A2|nhớ|I remember his face.|Tôi nhớ khuôn mặt anh ấy.
+arrive|v|A2|đến nơi|They arrive at noon.|Họ đến nơi vào buổi trưa.
+leave|v|A2|rời đi, để lại|We leave the house at seven.|Chúng tôi rời nhà lúc bảy giờ.
+carry|v|A2|mang, vác|He can carry two bags.|Anh ấy xách được hai túi.
+hurry|v|A2|vội, nhanh lên|We must hurry or we'll be late.|Phải nhanh lên không thì trễ mất.
+clean|v|A2|lau dọn|I clean my room on Sundays.|Tôi dọn phòng vào Chủ nhật.
+wash|v|A2|rửa, giặt|Please wash your hands first.|Hãy rửa tay trước đã.
+fix|v|A2|sửa|Can you fix this chair?|Bạn sửa được cái ghế này không?
+break|v|A2|làm vỡ, hỏng|Be careful not to break the glass.|Cẩn thận kẻo làm vỡ ly.
+throw|v|A2|ném, vứt|Don't throw it away.|Đừng vứt nó đi.
+catch|v|A2|bắt, đón kịp|I need to catch the bus.|Tôi phải đón kịp xe buýt.
+hold|v|A2|cầm, giữ|Could you hold my bag?|Bạn cầm giúp tôi cái túi nhé?
+drop|v|A2|làm rơi|Don't drop your phone.|Đừng làm rơi điện thoại.
+smell|v|A2|ngửi, có mùi|These flowers smell lovely.|Hoa này thơm quá.
+quiet|adj|A2|yên tĩnh|The street is quiet at night.|Con đường yên tĩnh về đêm.
+noisy|adj|A2|ồn ào|This place is too noisy.|Chỗ này ồn quá.
+dirty|adj|A2|bẩn|Your shoes are dirty.|Giày của bạn bẩn rồi.
+empty|adj|A2|trống, rỗng|The box is empty.|Cái hộp rỗng.
+heavy|adj|A2|nặng|This suitcase is heavy.|Cái vali này nặng.
+broken|adj|A2|bị hỏng|The elevator is broken.|Thang máy bị hỏng.
+busy|adj|A2|bận|I'm busy this afternoon.|Chiều nay tôi bận.
+ready|adj|A2|sẵn sàng|Dinner is ready.|Bữa tối xong rồi.
+early|adv|A2|sớm|She gets up early.|Cô ấy dậy sớm.
+usually|adv|A2|thường|I usually walk to work.|Tôi thường đi bộ đi làm.
+sometimes|adv|A2|thỉnh thoảng|We sometimes eat out.|Thỉnh thoảng chúng tôi ăn ngoài.
+together|adv|A2|cùng nhau|Let's go together.|Mình đi cùng nhau đi.
+neighbor|n|A2|hàng xóm|My neighbor has two dogs.|Hàng xóm của tôi có hai con chó.
+key|n|A2|chìa khóa|I lost my key again.|Tôi lại mất chìa khóa rồi.
+umbrella|n|A2|cái ô, dù|Take an umbrella with you.|Mang ô theo nhé.
+trash|n|A2|rác|Please take out the trash.|Đổ rác giúp nhé.
+blanket|n|B1|cái chăn|This blanket is very warm.|Cái chăn này rất ấm.
+pillow|n|B1|cái gối|I need a softer pillow.|Tôi cần cái gối mềm hơn.
+drawer|n|B1|ngăn kéo|The scissors are in the drawer.|Kéo ở trong ngăn kéo.
+towel|n|A2|khăn tắm|Is there a clean towel?|Có khăn sạch không?
+laundry|n|B1|đồ giặt|I do the laundry at night.|Tôi giặt đồ vào buổi tối.
+faucet|n|B2|vòi nước|The faucet is leaking.|Vòi nước bị rò.
+furniture|n|B1|đồ nội thất|We bought new furniture.|Chúng tôi mua đồ nội thất mới.
+ceiling|n|B1|trần nhà|The ceiling is very high.|Trần nhà rất cao.
+stairs|n|A2|cầu thang|Take the stairs, please.|Mời đi cầu thang bộ.
+habit|n|B1|thói quen|Reading is a good habit.|Đọc sách là thói quen tốt.
+chore|n|B1|việc nhà|Cooking is my favorite chore.|Nấu ăn là việc nhà tôi thích nhất.
+errand|n|B2|việc vặt|I have an errand to run.|Tôi có việc vặt phải đi làm.
+schedule|n|B1|lịch trình|My schedule is full today.|Lịch của tôi hôm nay kín rồi.
+appointment|n|B1|cuộc hẹn|I have an appointment at ten.|Tôi có cuộc hẹn lúc mười giờ.
+charge|v|B1|sạc, tính phí|I need to charge my phone.|Tôi cần sạc điện thoại.
+repair|v|B1|sửa chữa|They repair old bikes.|Họ sửa xe đạp cũ.
+replace|v|B1|thay thế|Please replace the battery.|Hãy thay pin.
+arrange|v|B1|sắp xếp|Let me arrange a meeting.|Để tôi sắp xếp một cuộc gặp.
+avoid|v|B1|tránh|I avoid driving at night.|Tôi tránh lái xe ban đêm.
+prefer|v|B1|thích hơn|I prefer tea to coffee.|Tôi thích trà hơn cà phê.
+manage|v|B1|xoay xở, quản lý|I can manage by myself.|Tôi tự xoay xở được.
+waste|v|B1|lãng phí|Don't waste your time.|Đừng lãng phí thời gian.
+spill|v|B2|làm đổ, tràn|Try not to spill the milk.|Cố đừng làm đổ sữa.
+stumble|v|B2|vấp|I saw him stumble on the step.|Tôi thấy anh ấy vấp ở bậc thềm.
+convenient|adj|B1|tiện lợi|This location is convenient.|Vị trí này rất tiện.
+comfortable|adj|B1|thoải mái|This sofa is comfortable.|Ghế sofa này thoải mái.
+familiar|adj|B1|quen thuộc|Your face looks familiar.|Trông bạn quen quen.
+messy|adj|B1|bừa bộn|My desk is always messy.|Bàn tôi lúc nào cũng bừa bộn.
+handy|adj|B2|tiện dụng, hữu ích|A flashlight is handy at night.|Đèn pin rất tiện khi trời tối.
+suddenly|adv|B1|đột nhiên|It suddenly started to rain.|Trời đột nhiên đổ mưa.
+probably|adv|B1|có lẽ|He is probably at home.|Có lẽ anh ấy ở nhà.
+almost|adv|A2|gần như, suýt|I almost missed the train.|Tôi suýt lỡ tàu.
+instead|adv|B1|thay vào đó|Let's walk instead.|Thay vào đó mình đi bộ đi.
+barely|adv|B2|hầu như không, vừa đủ|I could barely hear you.|Tôi hầu như không nghe thấy bạn.

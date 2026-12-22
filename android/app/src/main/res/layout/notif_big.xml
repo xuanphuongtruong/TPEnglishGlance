@@ -1,0 +1,16 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:gravity="center_vertical" android:orientation="horizontal">
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_weight="1" android:orientation="vertical">
+        <TextView android:id="@+id/word" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="1"
+            android:textAppearance="@android:style/TextAppearance.Material.Notification.Title" android:textSize="22sp"/>
+        <TextView android:id="@+id/mean" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="2"
+            android:textAppearance="@android:style/TextAppearance.Material.Notification"/>
+        <TextView android:id="@+id/ex" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:layout_marginTop="6dp" android:maxLines="4"
+            android:textAppearance="@android:style/TextAppearance.Material.Notification"/>
+    </LinearLayout>
+    <ImageView android:id="@+id/speak" android:layout_width="44dp" android:layout_height="44dp"
+        android:layout_marginStart="8dp" android:background="@drawable/speak_bg"
+        android:contentDescription="@string/listen" android:padding="11dp" android:src="@drawable/ic_speak"/>
+</LinearLayout>

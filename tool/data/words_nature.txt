@@ -1,0 +1,38 @@
+weather|n|A2|thời tiết|The weather is nice today.|Hôm nay thời tiết đẹp.
+rain|n|A2|mưa|We walked in the rain.|Chúng tôi đi bộ dưới mưa.
+storm|n|A2|cơn bão|A storm is coming tonight.|Tối nay bão đến.
+flood|n|B1|lũ lụt|The flood damaged many homes.|Trận lụt làm hư nhiều nhà.
+drought|n|B2|hạn hán|The drought lasted six months.|Hạn hán kéo dài sáu tháng.
+earthquake|n|B1|động đất|Did you feel the earthquake?|Bạn có thấy động đất không?
+cloud|n|A2|đám mây|There isn't a cloud in the sky.|Trời không một gợn mây.
+wind|n|A2|gió|The wind is strong today.|Hôm nay gió mạnh.
+season|n|A2|mùa|Spring is my favorite season.|Mùa xuân là mùa tôi thích nhất.
+temperature|n|B1|nhiệt độ|The temperature dropped quickly.|Nhiệt độ giảm nhanh.
+forest|n|A2|rừng|We got lost in the forest.|Chúng tôi bị lạc trong rừng.
+river|n|A2|con sông|The river is very deep.|Con sông rất sâu.
+mountain|n|A2|núi|We climbed the mountain at dawn.|Chúng tôi leo núi lúc bình minh.
+island|n|A2|hòn đảo|Phu Quoc is a large island.|Phú Quốc là một hòn đảo lớn.
+ocean|n|A2|đại dương|The ocean was calm.|Biển lặng.
+leaf|n|A2|lá cây|A leaf fell on my head.|Một chiếc lá rơi trúng đầu tôi.
+root|n|B1|rễ, gốc|The root goes very deep.|Rễ ăn rất sâu.
+soil|n|B1|đất|This soil is good for rice.|Đất này hợp trồng lúa.
+wood|n|A2|gỗ|The table is made of wood.|Cái bàn làm bằng gỗ.
+insect|n|B1|côn trùng|An insect bit my arm.|Côn trùng cắn vào tay tôi.
+wildlife|n|B2|động vật hoang dã|The park protects wildlife.|Công viên bảo vệ động vật hoang dã.
+environment|n|B1|môi trường|We must protect the environment.|Ta phải bảo vệ môi trường.
+pollution|n|B1|ô nhiễm|Air pollution is getting worse.|Ô nhiễm không khí ngày càng nặng.
+climate|n|B1|khí hậu|The climate here is mild.|Khí hậu ở đây ôn hòa.
+energy|n|B1|năng lượng|Turn off the lights to save energy.|Tắt đèn để tiết kiệm năng lượng.
+harvest|n|B2|vụ thu hoạch|The rice harvest was good.|Vụ lúa được mùa.
+sunrise|n|B1|bình minh|We watched the sunrise together.|Chúng tôi cùng ngắm bình minh.
+shade|n|B1|bóng râm|Let's sit in the shade.|Ngồi chỗ bóng râm đi.
+grow|v|A2|trồng, lớn lên|We grow our own vegetables.|Chúng tôi tự trồng rau.
+protect|v|B1|bảo vệ|Hats protect you from the sun.|Mũ che nắng cho bạn.
+melt|v|B1|tan chảy|The ice will melt soon.|Đá sẽ tan sớm thôi.
+freeze|v|B1|đóng băng|Lakes freeze in winter.|Hồ đóng băng vào mùa đông.
+survive|v|B1|sống sót|Few plants survive in the desert.|Ít cây sống được ở sa mạc.
+recycle|v|B1|tái chế|We recycle paper and glass.|Chúng tôi tái chế giấy và thủy tinh.
+humid|adj|B1|ẩm|Summers here are hot and humid.|Mùa hè ở đây nóng ẩm.
+foggy|adj|B1|có sương mù|It's foggy this morning.|Sáng nay có sương mù.
+wild|adj|B1|hoang dã|We saw a wild elephant.|Chúng tôi thấy một con voi hoang.
+shallow|adj|B2|nông, cạn|The water is shallow here.|Nước ở đây cạn.

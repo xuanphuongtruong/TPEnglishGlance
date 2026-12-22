@@ -1,0 +1,43 @@
+airport|n|A2|sân bay|How far is the airport?|Sân bay cách đây bao xa?
+flight|n|A2|chuyến bay|My flight was delayed.|Chuyến bay của tôi bị hoãn.
+ticket|n|A2|vé|I bought a return ticket.|Tôi mua vé khứ hồi.
+passport|n|A2|hộ chiếu|Show me your passport, please.|Vui lòng cho xem hộ chiếu.
+luggage|n|B1|hành lý|My luggage is missing.|Hành lý của tôi bị thất lạc.
+suitcase|n|A2|va li|Is this your suitcase?|Đây là va li của bạn à?
+hotel|n|A2|khách sạn|The hotel is near the beach.|Khách sạn gần bãi biển.
+reservation|n|B1|sự đặt chỗ|I have a reservation for two.|Tôi đã đặt chỗ cho hai người.
+destination|n|B1|điểm đến|Da Nang is a popular destination.|Đà Nẵng là điểm đến được ưa chuộng.
+journey|n|B1|hành trình|It was a long journey.|Đó là một hành trình dài.
+tourist|n|A2|khách du lịch|The town is full of tourist shops.|Thị trấn đầy cửa hàng cho khách du lịch.
+map|n|A2|bản đồ|Do you have a city map?|Bạn có bản đồ thành phố không?
+bridge|n|A2|cây cầu|Cross the bridge and turn left.|Qua cầu rồi rẽ trái.
+corner|n|A2|góc|The bank is on the corner.|Ngân hàng ở góc đường.
+traffic|n|A2|giao thông|The traffic is terrible today.|Hôm nay kẹt xe kinh khủng.
+passenger|n|B1|hành khách|Every passenger must wear a seat belt.|Mọi hành khách phải thắt dây an toàn.
+platform|n|B1|sân ga|The train leaves from platform two.|Tàu chạy từ sân ga số hai.
+delay|n|B1|sự chậm trễ|Sorry for the delay.|Xin lỗi vì sự chậm trễ.
+customs|n|B2|hải quan|We waited an hour at customs.|Chúng tôi chờ một tiếng ở hải quan.
+currency|n|B1|tiền tệ|What currency do they use?|Họ dùng loại tiền nào?
+souvenir|n|B1|quà lưu niệm|I bought a souvenir for Mom.|Tôi mua quà lưu niệm cho mẹ.
+adventure|n|B1|cuộc phiêu lưu|Our trip was a real adventure.|Chuyến đi đúng là một cuộc phiêu lưu.
+scenery|n|B2|phong cảnh|The scenery is beautiful.|Phong cảnh thật đẹp.
+landmark|n|B2|địa danh, mốc nổi bật|The tower is a famous landmark.|Tòa tháp là địa danh nổi tiếng.
+accommodation|n|B2|chỗ ở|The price includes accommodation.|Giá đã gồm chỗ ở.
+itinerary|n|B2|lịch trình chuyến đi|Send me your itinerary.|Gửi tôi lịch trình chuyến đi của bạn.
+fare|n|B1|tiền vé|The bus fare is cheap.|Tiền vé xe buýt rẻ.
+travel|v|A2|đi du lịch, di chuyển|I love to travel alone.|Tôi thích đi du lịch một mình.
+visit|v|A2|ghé thăm|We will visit the museum.|Chúng tôi sẽ thăm bảo tàng.
+pack|v|A2|đóng gói|I need to pack my clothes.|Tôi cần xếp quần áo.
+book|v|A2|đặt trước|Did you book the room?|Bạn đặt phòng chưa?
+explore|v|B1|khám phá|Let's explore the old town.|Hãy khám phá khu phố cổ.
+depart|v|B1|khởi hành|The ferry will depart soon.|Phà sắp khởi hành.
+board|v|B1|lên tàu, máy bay|It's time to board the plane.|Đến giờ lên máy bay rồi.
+rent|v|A2|thuê|We want to rent a motorbike.|Chúng tôi muốn thuê xe máy.
+foreign|adj|B1|nước ngoài|She speaks a foreign language.|Cô ấy nói một ngoại ngữ.
+crowded|adj|A2|đông đúc|The beach was crowded.|Bãi biển đông nghịt.
+nearby|adj|B1|gần đó|We ate at a nearby cafe.|Chúng tôi ăn ở quán gần đó.
+remote|adj|B2|hẻo lánh, từ xa|They live in a remote village.|Họ sống ở ngôi làng hẻo lánh.
+ancient|adj|B1|cổ xưa|Hue has many ancient temples.|Huế có nhiều đền chùa cổ.
+direct|adj|B1|trực tiếp|Is there a direct bus?|Có xe buýt đi thẳng không?
+abroad|adv|B1|ở nước ngoài|My brother lives abroad.|Anh tôi sống ở nước ngoài.
+straight|adv|A2|thẳng|Go straight for two blocks.|Đi thẳng hai dãy nhà.

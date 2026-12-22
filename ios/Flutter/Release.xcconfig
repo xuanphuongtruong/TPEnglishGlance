@@ -1,0 +1,4 @@
+#include? "Pods/Target Support Files/Pods-Runner/Pods-Runner.release.xcconfig"
+#include "Generated.xcconfig"
+// ID thử nghiệm của Google; thay bằng App ID iOS thật trước khi phát hành.
+ADMOB_APP_ID = ca-app-pub-3940256099942544~1458002511

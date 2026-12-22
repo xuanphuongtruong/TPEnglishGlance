@@ -1,0 +1,32 @@
+price|n|A2|giá|The price is too high.|Giá cao quá.
+discount|n|B1|giảm giá|Can you give me a discount?|Bạn giảm giá cho tôi được không?
+receipt|n|B1|biên lai|Keep the receipt, please.|Vui lòng giữ biên lai.
+cash|n|A2|tiền mặt|I don't have any cash.|Tôi không có tiền mặt.
+change|n|A2|tiền thối, sự thay đổi|Here is your change.|Tiền thối của bạn đây.
+size|n|A2|cỡ, kích thước|Do you have a larger size?|Có cỡ lớn hơn không?
+clothes|n|A2|quần áo|I need new clothes.|Tôi cần quần áo mới.
+bargain|n|B2|món hời|This jacket was a bargain.|Cái áo khoác này mua hời.
+refund|n|B1|tiền hoàn lại|I'd like a refund.|Tôi muốn được hoàn tiền.
+savings|n|B2|tiền tiết kiệm|I used all my savings.|Tôi đã dùng hết tiền tiết kiệm.
+loan|n|B1|khoản vay|He took a loan from the bank.|Anh ấy vay ngân hàng.
+debt|n|B2|món nợ|They finally paid the debt.|Cuối cùng họ đã trả hết nợ.
+tax|n|B1|thuế|The price includes tax.|Giá đã gồm thuế.
+fee|n|B1|phí|There is a small fee.|Có một khoản phí nhỏ.
+buy|v|A2|mua|Where did you buy that?|Bạn mua cái đó ở đâu?
+sell|v|A2|bán|Do you sell batteries?|Ở đây có bán pin không?
+pay|v|A2|trả tiền|Can I pay by card?|Tôi trả bằng thẻ được không?
+spend|v|A2|chi tiêu, dành|Don't spend too much money.|Đừng tiêu nhiều tiền quá.
+save|v|A2|tiết kiệm|I save money every month.|Tháng nào tôi cũng để dành tiền.
+earn|v|B1|kiếm (tiền)|How much do you earn?|Bạn kiếm được bao nhiêu?
+owe|v|B1|nợ|I owe you ten dollars.|Tôi nợ bạn mười đô.
+afford|v|B1|đủ tiền mua|I can't afford a new car.|Tôi không đủ tiền mua xe mới.
+compare|v|B1|so sánh|Compare the prices online.|Hãy so sánh giá trên mạng.
+return|v|A2|trả lại, quay về|I want to return this shirt.|Tôi muốn trả lại cái áo này.
+exchange|v|B1|đổi|Can I exchange it for a blue one?|Tôi đổi sang cái màu xanh được không?
+donate|v|B2|quyên góp|We donate old books every year.|Năm nào chúng tôi cũng tặng sách cũ.
+cheap|adj|A2|rẻ|The shoes were cheap.|Đôi giày đó rẻ.
+expensive|adj|A2|đắt|That watch is expensive.|Cái đồng hồ đó đắt.
+valuable|adj|B1|quý giá|This ring is valuable.|Chiếc nhẫn này quý giá.
+wealthy|adj|B2|giàu có|He comes from a wealthy family.|Anh ấy xuất thân nhà giàu.
+affordable|adj|B2|giá phải chăng|We need an affordable apartment.|Chúng tôi cần căn hộ giá phải chăng.
+brand|n|B1|thương hiệu|Which brand do you prefer?|Bạn thích hãng nào hơn?

@@ -72,4 +72,6 @@ workflows:
     publishing:
       app_store_connect:
         auth: integration
-        submit_to_testflight: true
+        # Chỉ tải lên. Tự gửi duyệt sẽ báo lỗi 422 khi bản trước còn đang chờ duyệt;
+        # muốn mời người ngoài thì gửi duyệt tay trong App Store Connect > TestFlight.
+        submit_to_testflight: false

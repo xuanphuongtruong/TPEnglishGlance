@@ -65,7 +65,7 @@ Hỏng ở bước nào thì chép log của bước đó. Bước "Kiểm tra n
    đổi quyền của App ID thì phải tạo lại profile.
 3. App Store Connect → Apps → tạo app mới với bundle id `com.thuphuc.tpenglishglance`.
 4. Codemagic → Code signing identities: có chứng chỉ Distribution và cả 2 profile ở trên.
-   Khóa App Store Connect tên `codemagic_app_store_key`, trùng tên trong `codemagic.yaml`.
+   Khóa App Store Connect tên `ThuPhuc-TPEnglishGlance`, trùng tên trong `codemagic.yaml`.
 5. Chạy `ios-testflight`, rồi cài qua app TestFlight.
 
 ### Bước 3: thử trên iPhone

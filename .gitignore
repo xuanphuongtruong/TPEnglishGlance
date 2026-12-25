@@ -43,3 +43,11 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Khóa và chứng chỉ Apple/Android: không bao giờ đưa lên git
+*.p8
+*.p12
+*.cer
+*.mobileprovision
+*.jks
+*.keystore

@@ -38,7 +38,7 @@ class _GuideScreenState extends State<GuideScreen> {
           children: Platform.isIOS
               ? [
                   const _LockPreview(),
-                  for (var i = 1; i <= 4; i++) _step(i, s['gI$i'], s['gI${i}d']),
+                  for (var i = 1; i <= 5; i++) _step(i, s['gI$i'], s['gI${i}d']),
                 ]
               : [
                   _step(1, s['gA1'], s['gA1d'],
@@ -108,7 +108,14 @@ class _LockPreview extends StatelessWidget {
           child: Column(children: [
             Text('② borrow', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600)),
             Text('12:05', style: TextStyle(fontSize: 72, height: 1.1, fontWeight: FontWeight.w700)),
-            Text('③ /ˈbɑːroʊ/ · mượn  🔊', style: TextStyle(fontSize: 15)),
+            SizedBox(height: 6),
+            Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Expanded(child: Text('③ borrow 🔊\nmượn',
+                  style: TextStyle(fontSize: 17, height: 1.3, fontWeight: FontWeight.w700))),
+              SizedBox(width: 12),
+              Expanded(child: Text('Can I borrow your pen?',
+                  style: TextStyle(fontSize: 14, height: 1.3))),
+            ]),
           ]),
         ),
       );
